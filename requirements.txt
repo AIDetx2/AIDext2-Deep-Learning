@@ -1,0 +1,13 @@
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
+nltk
+sentence-transformers
+wordfreq
+textstat
+torch
+transformers
+zstandard
+matplotlib
