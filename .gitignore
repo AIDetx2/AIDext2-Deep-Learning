@@ -26,3 +26,5 @@ __pycache__/
 #Remove this later to send final models/features to GitHub
 *.joblib 
 *.csv
+
+.out

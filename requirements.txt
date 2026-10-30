@@ -11,3 +11,5 @@ torch
 transformers
 zstandard
 matplotlib
+transformers
+torch
