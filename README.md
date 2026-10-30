@@ -4,10 +4,10 @@ This directory contains the scripts and resources required to train, evaluate, a
 
 ## Architecture
 
-Both tasks use `bert-base-uncased` as the underlying language model, fine-tuned for sequence classification. The architecture consists of the following stages:
+Both tasks use `bert-base-uncased` as the underlying language model, fine-tuned for sequence classification.
 
 
-[BERT Architecture](media/bert_arch.png)
+![BERT Architecture](media/bert_arch.png)
 
 ## BERT
 
