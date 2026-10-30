@@ -1,23 +1,3 @@
-"""
-evaluate_multiclass.py
-──────────────────────
-Loads a saved multiclass classifier (AI source attribution) and computes:
-  - Macro F1, Weighted F1, Accuracy, Precision, Recall
-  - AUROC (macro one-vs-rest)
-  - AUPRC (macro one-vs-rest)
-  - Per-class breakdown of all metrics
-  - Confusion matrix plot
-  - Per-class F1 bar chart
-  - ROC curves (one per class + macro average)
-  - Precision-Recall curves (one per class + macro average)
-
-Usage:
-    python evaluate_multiclass.py \
-        --model_dir  bert_models_multiclass/saved_model \
-        --ai_dir     ../../Dataset/AI_final \
-        --out_dir    bert_models_multiclass/evaluation
-"""
-
 import os
 import sys
 import json

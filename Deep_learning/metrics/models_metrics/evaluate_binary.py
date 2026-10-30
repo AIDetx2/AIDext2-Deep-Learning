@@ -1,21 +1,3 @@
-"""
-evaluate_binary.py
-──────────────────
-Loads a saved binary classifier (Human vs AI) and computes:
-  - AUROC  (Area Under the ROC Curve)
-  - AUPRC  (Area Under the Precision-Recall Curve)
-  - F1, Accuracy, Precision, Recall at the saved threshold
-  - Confusion matrix
-  - ROC curve plot
-  - Precision-Recall curve plot
-
-Usage:
-    python evaluate_binary.py \
-        --model_dir bert_models_headtail/saved_model \
-        --human_file ../../../Human/human_corpus_ids.jsonl \
-        --ai_dir     ../../../AI_final
-"""
-
 import os
 import json
 import argparse
